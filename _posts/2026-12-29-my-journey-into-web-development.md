@@ -41,8 +41,9 @@ I know there's still a lot to learn, but I'm excited about the journey ahead.
 
 ## Looking Thoughts
 
-Web development is more than writing code. It's about solving problems, bringing ideas to life, and creating experiences that people can use.
+Web development is more than writing code. It's about solving problems, bringing ideas to life, and creating experiences that people can use. This is only the beginning of my journey.
 
-This is only the beginning of my journey.
+<img width="1000" height="700" alt="17985900412714059621905129268545" src="https://github.com/user-attachments/assets/55a25898-8324-4763-9a01-f840a5fd9f22" />
 
-Explore. Learn. Grow.
+
+Explore. Learn. Grow. 💪

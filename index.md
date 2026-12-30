@@ -2,7 +2,7 @@
 Welcome to my blog! A space for ideas, inspiration, knowledge, and creativity.
 Life is full of things to discover, skills to develop, and stories worth sharing. This blog is where I document interesting topics, share useful information, and explore ideas that can make a difference.
 
-<img width="1080" height="603" alt="1798501913132818453119438405635" src="https://github.com/user-attachments/assets/b7c21962-837b-4d63-8acd-0db8b0144f25" />
+<img width="1000" height="500" alt="1798501913132818453119438405635" src="https://github.com/user-attachments/assets/b7c21962-837b-4d63-8acd-0db8b0144f25" />
 
 ## What You'll Find Here
 ### Knowledge & Innovation
